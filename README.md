@@ -1,4 +1,4 @@
-# PassCheck
+# PassChecker
 A beginner desktop app that rates password strength and gives tips.
 
 ## How to run
