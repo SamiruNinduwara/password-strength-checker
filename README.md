@@ -7,6 +7,16 @@ A beginner desktop app that rates password strength and gives tips.
 - Gives tips to improve it
 - Hides the password while typing
 
+## ⬇️ Download
+
+[![Download PassCheck](https://img.shields.io/badge/⬇️_Download-PassCheck_v1.0-2ea44f?style=for-the-badge)](https://github.com/SamiruNinduwara/password-strength-checker/archive/refs/tags/v1.0.zip)
+
+1. Click the green button
+2. Extract the ZIP file
+3. Run `python app.py`
+
+> Never type your real password into a test tool.
+
 ## 🚀 How to run
 python app.py
 
